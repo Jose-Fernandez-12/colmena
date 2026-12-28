@@ -6,9 +6,11 @@ Escribes una **meta**. El **orquestador** del proyecto, que puede ser cualquier 
 
 ## Demo
 
-![Demo de Colmena](docs/demo.gif)
+[![Demo de Colmena](docs/preview.webp)](docs/demo.mp4)
 
-Una meta real de principio a fin: pedirle una landing page con HTML y CSS propios, ver al orquestador decidir que no vale la pena repartirla, seguir al agente mientras trabaja y revisar el tablero, el grafo y la memoria de cada agente. El recorrido completo, incluida la web resultante, está en [docs/demo.mp4](docs/demo.mp4).
+De una meta a los cambios fusionados: el orquestador propone el plan, varios agentes trabajan en paralelo, uno pide permiso y los cambios se revisan antes de pasar al proyecto. La interfaz es la de la app; la sesión y las respuestas de los agentes son datos de ejemplo.
+
+Haz clic en la imagen para ver el [video completo](docs/demo.mp4).
 
 ## Requisitos
 
