@@ -4,6 +4,14 @@ App de escritorio (Tauri, por ahora para macOS) para orquestar muchos agentes de
 
 Escribes una **meta**. El **orquestador** del proyecto, que puede ser cualquier agente o bot registrado, decide si la hace un agente solo o si la reparte en tareas con dependencias. Revisas el plan y lo lanzas. En el **tablero** ves qué agente trabaja, cuál espera tu aprobación, cuál espera a que otro termine y qué cambios están pendientes de fusionar.
 
+## Demo
+
+[![Demo de Colmena](docs/preview.webp)](docs/demo.mp4)
+
+De una meta a los cambios fusionados: el orquestador propone el plan, varios agentes trabajan en paralelo, uno pide permiso y los cambios se revisan antes de pasar al proyecto. La interfaz es la de la app; la sesión y las respuestas de los agentes son datos de ejemplo.
+
+Haz clic en la imagen para ver el [video completo](docs/demo.mp4).
+
 ## Requisitos
 
 - Rust (`brew install rustup && rustup default stable`) y Xcode Command Line Tools
